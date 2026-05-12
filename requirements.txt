@@ -1,0 +1,47 @@
+# Core RAG dependencies
+langchain
+langchain-community
+langchain-core
+
+# Embeddings
+sentence-transformers
+transformers
+torch
+
+# Vector Databases
+faiss-cpu
+chromadb
+
+# LLM APIs
+openai
+huggingface-hub
+
+# Data processing
+datasets
+beautifulsoup4
+tqdm
+requests
+
+# NLP utilities
+nltk
+scikit-learn
+
+# Web App
+streamlit
+streamlit-chat
+
+# Evaluation
+rouge-score
+bert-score
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+python-dotenv
+pydantic
+loguru
+rich
+numpy
+pandas
